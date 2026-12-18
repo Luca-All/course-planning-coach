@@ -27,3 +27,9 @@ The skill itself is the file [`hochschuldidaktik-coach/SKILL.md`](hochschuldidak
 ## Kurz auf Deutsch
 
 Ein Claude-Skill, der Claude zum **hochschuldidaktischen Coach** macht: Er plant keine Lehrveranstaltungen für dich, sondern stellt Reflexionsfragen, fordert Begründungen ein und gibt kriteriengeleitetes Feedback. Nutzung: ZIP herunterladen, in Claude bei den Skills hochladen, Chat starten.
+
+---
+
+## License
+
+© Luca ([Luca-All](https://github.com/Luca-All)). Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/): you may use, share and adapt this skill, also commercially, as long as you give appropriate credit and indicate if changes were made. See [LICENSE](LICENSE).
